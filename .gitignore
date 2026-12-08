@@ -1,0 +1,34 @@
+# Visual Studio and native build output
+.vs/
+*.user
+bin/
+obj/
+build/
+Debug/
+Release/
+CMakeUserPresets.json
+*.exe
+*.dll
+*.lib
+*.a
+*.obj
+*.o
+*.pdb
+*.ilk
+*.elf
+*.hex
+*.map
+*.pgm
+
+# Local capture data and replay output
+/data/
+*.gray
+/pc/*/validation/*
+!/pc/*/validation/test_*.c
+
+# Local TC264 vendor SDK and IDE output
+/firmware/one_battle/libraries/
+.metadata/
+.ads/
+winIDEA/
+Flash_Files/
